@@ -32,6 +32,7 @@ const TicketsSection = ({ onStatusChange }) => {
         // Prevent duplicate selection
         if (!selectedCards.some(c => c.id === card.id) && !resolvedCards.some(c => c.id === card.id)) {
             setSelectedCards(prev => [...prev, card]);
+            setCards(prev => prev.filter(c => c.id !== card.id));
             setInProgressCount(c => c + 1);
             toast.success('Successfully selected the card!');
         }

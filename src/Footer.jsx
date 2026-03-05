@@ -1,5 +1,8 @@
 import React from 'react';
 import { FaFacebook } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
+import { IoIosMail } from 'react-icons/io';
+import { RxLinkedinLogo } from 'react-icons/rx';
 
 const Footer = () => {
         return (
@@ -37,10 +40,10 @@ const Footer = () => {
                         <div className="md:w-1/6">
                             <h2 className="font-semibold mb-2">Social Links</h2>
                             <ul className="space-y-1 text-sm text-gray-300">
-                                <li className="flex items-center gap-2"><span className="inline-block"><svg width="16" height="16" fill="currentColor" className="text-gray-400"><circle cx="8" cy="8" r="8"/></svg></span>@CS — Ticket System</li>
-                                <li className="flex items-center gap-2"><span className="inline-block"><svg width="16" height="16" fill="currentColor" className="text-gray-400"><rect x="2" y="2" width="12" height="12" rx="3"/></svg></span>@CS — Ticket System</li>
-                                <li className="flex items-center gap-2"><span className="inline-block"></span><FaFacebook size={24} />@CS — Ticket System</li>
-                                <li className="flex items-center gap-2"><span className="inline-block"><svg width="16" height="16" fill="currentColor" className="text-gray-400"><rect x="4" y="7" width="8" height="2" rx="1"/></svg></span>support@cst.com</li>
+                                <li className="flex items-center gap-2"><span className="inline-block"></span><a href="https://twitter.com" target="_blank" rel="noopener noreferrer"><FaXTwitter size={24} /></a> @CS — Ticket System</li>
+                                <li className="flex items-center gap-2"><span className="inline-block"></span><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><RxLinkedinLogo size={24} /></a> @CS — Ticket System</li>
+                                <li className="flex items-center gap-2"><span className="inline-block"></span><a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><FaFacebook size={24} /></a> @CS — Ticket System</li>
+                                <li className="flex items-center gap-2"><span className="inline-block"></span><a href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2Fu%2F0%2F&dsh=S-1187414672%3A1772680416058718&emr=1&followup=https%3A%2F%2Fmail.google.com%2Fmail%2Fu%2F0%2F&ifkv=ASfE1-pPSFGOJLq7Q9uPHiVqneuLRZ0sTD711Jn1hIs2XBUZ-WAnOuDEDiTlhpf0CdE4vlx2Dx8o1Q&osid=1&passive=1209600&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin#inbox"><IoIosMail size={26} /></a> support@cst.com</li>
                             </ul>
                         </div>
                     </div>

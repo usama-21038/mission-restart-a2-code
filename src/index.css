@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+.gradient-bg {
+  /* height: 100vh; */
+  background: linear-gradient(to right, #632EE3, #9F62F2);
+}
+
+.gradient-bg-two {
+  background: linear-gradient(to right, #54CF68, #00827A);
+
+
+}
+
+.bg-image{
+  
+  background: url("./assets/vector1.png");
+ background-size: cover;
+  
+ 
+}
